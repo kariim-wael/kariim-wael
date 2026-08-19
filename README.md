@@ -15,11 +15,10 @@
 
 ### 👨‍💻 About Me
 
-- 🎓 **3rd-year Electronics and Electrical Communications Engineering student** at Cairo University.
+- 🎓 **Senior Electronics and Electrical Communications Engineering student** at Cairo University.
 - 🔬 Passionate about the full **RTL-to-GDSII ASIC flow**.
 - 🛠️ Specializing in **Functional Verification** (SystemVerilog, UVM, SVA) & **Digital Design** (Verilog, AMBA AHB/APB, SoC integration).
 - 🏆 **1st Place Winner** at IEEE ComSoc Modifier 10.0 Digital IC Design Hackathon.
-- 🌱 Currently learning deeper integration of AI/ML in Hardware Verification workflows.
 - 🎯 Looking for opportunities to apply my skills in a real engineering-floor problem and industry-standard projects.
 
 ---
@@ -36,13 +35,12 @@
 ![C++](https://img.shields.io/badge/C++-%2300599C.svg?style=flat-square&logo=c%2B%2B&logoColor=white)
 ![C](https://img.shields.io/badge/C-%230A5998.svg?style=flat-square&logo=c&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat-square&logo=mathworks&logoColor=white)
 
 **EDA Tools & Implementation:**
 ![Questa Sim](https://img.shields.io/badge/Questa_Sim-00A651?style=flat-square)
 ![Vivado](https://img.shields.io/badge/Xilinx_Vivado-E31837?style=flat-square)
 ![Synopsys](https://img.shields.io/badge/Synopsys_Design_Compiler-5A2A82?style=flat-square)
-![ASIC Flow](https://img.shields.io/badge/ASIC_Flow-FF8C00?style=flat-square)
+![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat-square&logo=mathworks&logoColor=white)
 
 ---
 
