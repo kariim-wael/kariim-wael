@@ -46,11 +46,10 @@
 
 ### ⚡ Featured Projects & Highlights
 
-- 🏆 **[1st Place - IEEE Hackathon] Streamed Result Processing:** Designed & verified a high-throughput Verilog/SystemVerilog RTL module via FPGA & ASIC flows.
+- 🏆 **[1st Place - IEEE Hackathon] Streamed Result Processing:** Designed & verified a high-throughput Verilog/SV RTL module via FPGA & ASIC flows.
 - 🖥️ **32-bit MIPS Processor:** Developed and fully verified a 5-stage pipelined SoC with AMBA interfaces and formal verification.
 - ⚙️ **Low-Power Multi-Clock System (RTL-to-GDS):** Designed, synthesized, and executed the complete ASIC flow for a digital system using Synopsys tools.
 - 🕹️ **8-bit Pipelined Processor:** Implemented a custom Von Neumann architecture with hazard detection, data forwarding, and interrupt handling.
-- 🔍 **AXI4-Compliant Slave Verification:** Built a coverage-driven SystemVerilog environment using constrained randomization and SVA.
 - 📡 **Digital Comm Systems Simulation:** Analyzed BER for various modulations and implemented optimum receivers in MATLAB.
 
 ---
