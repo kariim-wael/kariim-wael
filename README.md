@@ -15,7 +15,7 @@
 
 ### 👨‍💻 About Me
 
-- 🎓 **Senior Electronics and Electrical Communications Engineering student** at Cairo University.
+- 🎓 **3rd-year Electronics and Electrical Communications Engineering student** at Cairo University.
 - 🔬 Passionate about the full **RTL-to-GDSII ASIC flow**.
 - 🛠️ Specializing in **Functional Verification** (SystemVerilog, UVM, SVA) & **Digital Design** (Verilog, AMBA AHB/APB, SoC integration).
 - 🏆 **1st Place Winner** at IEEE ComSoc Modifier 10.0 Digital IC Design Hackathon.
@@ -53,8 +53,11 @@
 
 ---
 
-### ⚡ Recent Highlights
+### ⚡ Featured Projects & Highlights
 
-- 🖥️ Designed and implemented a **32-bit MIPS processor** with a 5-stage pipeline architecture (SoC & Verification).
-- ⚙️ Developed an **8-bit Pipelined Processor** based on Von Neumann architecture with custom ISA.
-- 📡 Simulated **Digital Communication Systems** & mitigated Inter-Symbol Interference (ISI) using MATLAB.
+- 🏆 **[1st Place Winner - IEEE Hackathon] Streamed Intermediate-Result Processing Module:** Co-designed and verified a synthesizable Verilog/SystemVerilog RTL module for high-throughput processing, validated through FPGA & ASIC flows.
+- 🖥️ **32-bit MIPS Processor (SoC & Verification):** Developed a 5-stage pipeline architecture with 55-instructions, AMBA AHB/APB bus interfaces, and a 2-bit branch predictor. Completed RTL design, synthesis, STA, and formal verification.
+- ⚙️ **RTL to GDS Implementation of Low Power Multi-Clock System:** Designed system blocks from scratch, performed RTL synthesis using Synopsys Design Compiler, verified equivalence using Formality, and executed the full ASIC flow.
+- 🕹️ **8-bit Pipelined Processor Design:** Implemented a custom 5-stage pipelined Von Neumann processor with custom ISA, FSM-based control unit, hazard detection, and interrupt handling.
+- 🔍 **AXI4-Compliant Memory-Mapped Slave Verification:** Built a coverage-driven SystemVerilog verification environment using constrained randomization, assertions, and functional coverage.
+- 📡 **Digital Communication Systems Simulation:** Simulated AWGN channels, evaluated BER for BPSK/QPSK/16-QAM, and designed optimum receivers using MATLAB.
