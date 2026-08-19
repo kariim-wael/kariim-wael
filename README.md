@@ -1,6 +1,6 @@
 <h1 align="center">Hi there, I'm Karim Wael! 👋</h1>
 
-<h3 align="center">Digital IC Design & Hardware Verification Enthusiast 🚀 | EECE Student @ Cairo University</h3>
+<h3 align="center">Digital IC Design & Hardware Verification Enthusiast  | EECE Student @ Cairo University</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/karim-wael-5028a9320" target="_blank">
