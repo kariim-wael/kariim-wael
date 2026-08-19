@@ -54,4 +54,4 @@
 
 ---
 
-<p align="center"><i>Always eager to learn and build reliable hardware architectures. Feel free to connect!</i></p>
+<p align="center"><i>Always eager to learn and take on new challenges. Feel free to connect!</i></p>
