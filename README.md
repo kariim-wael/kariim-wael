@@ -15,7 +15,7 @@
 
 ### 👨‍💻 About Me
 
-- 🎓 **3rd-year Electronics and Electrical Communications Engineering student** at Cairo University.
+- 🎓 **Senior Electronics and Electrical Communications Engineering student** at Cairo University.
 - 🔬 Passionate about the full **RTL-to-GDSII ASIC flow**.
 - 🛠️ Specializing in **Functional Verification** (SystemVerilog, UVM, SVA) & **Digital Design** (Verilog, AMBA AHB/APB, SoC integration).
 - 🏆 **1st Place Winner** at IEEE ComSoc Modifier 10.0 Digital IC Design Hackathon.
@@ -44,20 +44,15 @@
 
 ---
 
-### 📊 GitHub Stats
+### ⚡ Featured Projects & Highlights
 
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=kariim-wael&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kariim-wael&layout=compact&theme=radical&hide_border=true&bg_color=0D1117" />
-</p>
+- 🏆 **[1st Place - IEEE Hackathon] Streamed Result Processing:** Designed & verified a high-throughput Verilog/SystemVerilog RTL module via FPGA & ASIC flows.
+- 🖥️ **32-bit MIPS Processor:** Developed and fully verified a 5-stage pipelined SoC with AMBA interfaces and formal verification.
+- ⚙️ **Low-Power Multi-Clock System (RTL-to-GDS):** Designed, synthesized, and executed the complete ASIC flow for a digital system using Synopsys tools.
+- 🕹️ **8-bit Pipelined Processor:** Implemented a custom Von Neumann architecture with hazard detection, data forwarding, and interrupt handling.
+- 🔍 **AXI4-Compliant Slave Verification:** Built a coverage-driven SystemVerilog environment using constrained randomization and SVA.
+- 📡 **Digital Comm Systems Simulation:** Analyzed BER for various modulations and implemented optimum receivers in MATLAB.
 
 ---
 
-### ⚡ Featured Projects & Highlights
-
-- 🏆 **[1st Place Winner - IEEE Hackathon] Streamed Intermediate-Result Processing Module:** Co-designed and verified a synthesizable Verilog/SystemVerilog RTL module for high-throughput processing, validated through FPGA & ASIC flows.
-- 🖥️ **32-bit MIPS Processor (SoC & Verification):** Developed a 5-stage pipeline architecture with 55-instructions, AMBA AHB/APB bus interfaces, and a 2-bit branch predictor. Completed RTL design, synthesis, STA, and formal verification.
-- ⚙️ **RTL to GDS Implementation of Low Power Multi-Clock System:** Designed system blocks from scratch, performed RTL synthesis using Synopsys Design Compiler, verified equivalence using Formality, and executed the full ASIC flow.
-- 🕹️ **8-bit Pipelined Processor Design:** Implemented a custom 5-stage pipelined Von Neumann processor with custom ISA, FSM-based control unit, hazard detection, and interrupt handling.
-- 🔍 **AXI4-Compliant Memory-Mapped Slave Verification:** Built a coverage-driven SystemVerilog verification environment using constrained randomization, assertions, and functional coverage.
-- 📡 **Digital Communication Systems Simulation:** Simulated AWGN channels, evaluated BER for BPSK/QPSK/16-QAM, and designed optimum receivers using MATLAB.
+<p align="center"><i>Always eager to learn and build reliable hardware architectures. Feel free to connect!</i></p>
